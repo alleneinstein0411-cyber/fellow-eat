@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="十月導生聚・東京箱根三天兩夜完整規劃">
+<title>十月導生聚・東京箱根 3天2夜</title>
+<style>
+  :root{
+    --ink:#22303F;
+    --ink-soft:#4A5A6B;
+    --caption:#6B7684;
+    --paper:#F7F6F3;
+    --paper-2:#F1EFE9;
+    --card:#FFFFFF;
+    --line:#DDDCD5;
+    --line-soft:#E8E6DF;
+    --indigo:#2C4A6E;
+    --indigo-deep:#1E3350;
+    --indigo-wash:#EDF1F4;
+    --shu:#C7472E;
+    --shu-wash:#F9EEEA;
+    --gold:#A17E33;
+    --gold-wash:#F6F0E2;
+    --good:#3E7C54;
+    --serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif TC","Songti TC",serif;
+    --sans:"PingFang TC","Hiragino Sans","Noto Sans TC",sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75;margin:0;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:788px;margin:0 auto;padding:44px 20px 96px}
+
+  /* ---------- header ---------- */
+  header{position:relative;border-bottom:2px solid var(--ink);padding:6px 0 30px;margin-bottom:16px}
+  .kicker{font-size:13px;letter-spacing:.34em;color:var(--indigo);margin:0 0 16px;font-weight:600}
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(31px,6.2vw,46px);line-height:1.22;margin:0 0 12px;text-wrap:balance;letter-spacing:.01em}
+  .subtitle{font-family:var(--serif);font-size:17px;color:var(--ink-soft);margin:0 0 24px;letter-spacing:.02em}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:12.5px;padding:5px 12px;border:1px solid var(--line);background:var(--card);border-radius:2px;color:var(--ink-soft);letter-spacing:.02em}
+  .chip.key{border-color:var(--shu);color:var(--shu);background:var(--shu-wash);font-weight:600}
+  .vertical{position:absolute;right:2px;top:8px;writing-mode:vertical-rl;font-family:var(--serif);font-size:13px;letter-spacing:.5em;color:var(--caption)}
+  @media(max-width:600px){.vertical{display:none}}
+
+  /* ---------- section scaffolding ---------- */
+  section{margin-top:56px}
+  .sec-head{display:flex;align-items:flex-start;gap:16px;border-top:1px solid var(--line);padding-top:22px;margin-bottom:22px}
+  .sec-num{font-family:var(--serif);font-size:40px;line-height:.9;color:var(--gold);font-weight:600;flex:none;width:44px;text-align:center;opacity:.85}
+  .sec-head .eyebrow{margin-top:2px}
+  .sec-head h2{margin:2px 0 0}
+  .eyebrow{font-size:11.5px;letter-spacing:.3em;color:var(--indigo);font-weight:700;margin:0 0 6px}
+  h2{font-family:var(--serif);font-weight:600;font-size:25px;margin:0 0 16px;line-height:1.35;text-wrap:balance;letter-spacing:.01em}
+  h3{font-family:var(--serif);font-weight:600;font-size:18px;margin:30px 0 12px;letter-spacing:.02em}
+  h3 .h3-en{font-family:var(--sans);font-size:11px;letter-spacing:.24em;color:var(--caption);font-weight:600;margin-left:10px;vertical-align:2px}
+  p{margin:0 0 14px;max-width:44em}
+  .note{font-size:13.5px;color:var(--caption)}
+  strong{font-weight:600}
+  .shu{color:var(--shu);font-weight:600}
+  .ind{color:var(--indigo);font-weight:600}
+
+  /* verdict block */
+  .verdict{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--shu);padding:20px 24px;margin-bottom:14px}
+  .verdict:last-of-type{margin-bottom:0}
+  .verdict p{margin:0 0 10px}
+  .verdict p:last-child{margin:0}
+  .vlabel{font-size:12px;letter-spacing:.14em;color:var(--shu);font-weight:700;display:block;margin-bottom:4px}
+
+  /* fact card */
+  .fact{background:var(--card);border:1px solid var(--line);padding:18px 22px;margin-bottom:14px}
+  .fact h3{margin:0 0 8px}
+  .fact p{margin:0 0 8px;font-size:14.5px}
+  .fact p:last-child{margin:0}
+  .fact ul{margin:0;padding-left:1.15em}
+  .fact li{font-size:14.5px;margin-bottom:7px}
+  .fact li:last-child{margin-bottom:0}
+
+  /* ---------- tables ---------- */
+  .scroll{overflow-x:auto;border:1px solid var(--line);background:var(--card);margin-bottom:14px}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:520px}
+  caption{caption-side:top;text-align:left;font-size:12px;color:var(--caption);padding:10px 14px 0;letter-spacing:.04em}
+  th{font-size:12px;letter-spacing:.06em;color:var(--caption);font-weight:600;text-align:left;padding:11px 14px;border-bottom:1.5px solid var(--ink);white-space:nowrap;background:var(--paper-2)}
+  td{padding:11px 14px;border-bottom:1px solid var(--line-soft);vertical-align:top;line-height:1.6}
+  tr:last-child td{border-bottom:none}
+  tr.pick td{background:var(--shu-wash)}
+  tr.avoid td{color:var(--caption)}
+  td.num,th.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+  td.c,th.c{text-align:center}
+  .colwin{background:var(--indigo-wash)}
+  .score-win{color:var(--indigo);font-weight:700}
+  .win-num{font-weight:700;font-variant-numeric:tabular-nums;color:var(--indigo)}
+
+  /* pills */
+  .pill{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:2px;font-weight:600;white-space:nowrap;letter-spacing:.02em}
+  .pill.rec{background:var(--indigo);color:#fff}
+  .pill.avoid{background:var(--shu-wash);color:var(--shu);border:1px solid var(--shu)}
+  .pill.hold{background:var(--paper-2);color:var(--caption);border:1px solid var(--line)}
+  .pill.warn{background:var(--gold-wash);color:var(--gold);border:1px solid var(--gold)}
+
+  /* ---------- timeline ---------- */
+  .tl{list-style:none;margin:0 0 8px;padding:0;border-left:2px solid var(--indigo)}
+  .tl li{position:relative;padding:0 0 18px 22px}
+  .tl li::before{content:"";position:absolute;left:-6px;top:9px;width:10px;height:10px;background:var(--paper);border:2px solid var(--indigo);border-radius:50%}
+  .tl li:last-child{padding-bottom:0}
+  .tl .t{font-variant-numeric:tabular-nums;font-weight:600;color:var(--indigo);margin-right:8px;white-space:nowrap}
+  .tl li.hot::before{border-color:var(--shu);background:var(--shu)}
+  .tl li.hot .t{color:var(--shu)}
+
+  /* ---------- day cards ---------- */
+  .day{background:var(--card);border:1px solid var(--line);padding:20px 24px;margin-bottom:14px}
+  .day.soul-card{border-left:3px solid var(--gold)}
+  .day-label{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+  .day-num{font-family:var(--serif);font-size:12.5px;letter-spacing:.2em;color:var(--gold);font-weight:600;white-space:nowrap}
+  .day h3{margin:0;font-size:18px}
+  .day p{margin:0 0 10px;font-size:14.5px}
+  .day p:last-child{margin:0}
+  .day .soul{border-left:3px solid var(--gold);background:var(--gold-wash);padding:9px 14px;font-size:13px;margin-top:12px;color:var(--ink-soft)}
+  .day .rain{border-left:3px solid var(--indigo);background:var(--indigo-wash);padding:9px 14px;font-size:13px;margin-top:10px;color:var(--ink-soft)}
+  .subplan{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+  .subplan .sp-t{font-weight:600;font-size:14px;color:var(--indigo);margin-bottom:2px}
+
+  /* ---------- restaurant cards ---------- */
+  .resto{display:grid;gap:14px}
+  .r-card{background:var(--card);border:1px solid var(--line);padding:18px 22px}
+  .r-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .r-name{font-family:var(--serif);font-weight:600;font-size:17px}
+  .r-price{font-variant-numeric:tabular-nums;font-size:13.5px;color:var(--gold);font-weight:600;white-space:nowrap}
+  .r-style{font-size:12.5px;color:var(--caption);margin:2px 0 8px}
+  .r-card p{font-size:14px;margin:0 0 8px}
+  .r-card p:last-child{margin:0}
+  .tag{display:inline-block;font-size:11px;padding:1px 8px;background:var(--indigo-wash);color:var(--indigo);border-radius:2px;margin-left:6px;vertical-align:1px;font-weight:600}
+
+  /* two-up hotel cards */
+  .hotels{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:560px){.hotels{grid-template-columns:1fr}}
+  .h-card{background:var(--card);border:1px solid var(--line);padding:16px 20px}
+  .h-card.up{border-top:3px solid var(--gold)}
+  .h-name{font-family:var(--serif);font-weight:600;font-size:15.5px;margin-bottom:4px;line-height:1.4}
+  .h-tag{font-size:11px;letter-spacing:.1em;color:var(--gold);font-weight:600;margin-bottom:8px}
+  .h-card p{font-size:13.5px;margin:0 0 8px}
+  .h-price{font-variant-numeric:tabular-nums;font-size:13px;color:var(--ink-soft);font-weight:600;border-top:1px solid var(--line-soft);padding-top:8px;margin:0}
+
+  /* ---------- talk layers ---------- */
+  .layers{list-style:none;margin:0;padding:0;counter-reset:layer}
+  .layers li{counter-increment:layer;padding:13px 0 13px 46px;position:relative;border-bottom:1px dashed var(--line);font-size:14.5px}
+  .layers li:last-child{border-bottom:none}
+  .layers li::before{content:counter(layer);position:absolute;left:0;top:12px;width:28px;height:28px;border:1px solid var(--indigo);color:var(--indigo);font-family:var(--serif);font-size:14px;display:flex;align-items:center;justify-content:center;border-radius:50%;font-weight:600}
+  .layers b{font-weight:600;color:var(--indigo)}
+  .principle{margin-top:14px;font-family:var(--serif);font-size:15px;color:var(--ink);border-left:3px solid var(--shu);padding:4px 0 4px 14px}
+
+  /* ---------- risk / gf ---------- */
+  .risk{border:1px solid var(--line);border-left:3px solid var(--shu);background:var(--card);padding:14px 20px;margin-bottom:11px;font-size:14px}
+  .risk b{color:var(--shu)}
+  .gf{background:var(--card);border:1px solid var(--line);padding:20px 24px}
+  .gf p{font-size:14.5px}
+  .gf ul{margin:0;padding-left:1.15em}
+  .gf li{font-size:14.5px;margin-bottom:9px}
+  .gf li:last-child{margin-bottom:0}
+  .gf li b{color:var(--indigo)}
+
+  /* backup plan */
+  .backup{background:var(--paper-2);border:1px solid var(--line);padding:20px 24px}
+  .backup p{font-size:14.5px}
+  .backup .cond{background:var(--card);border:1px solid var(--line);padding:14px 18px;margin-top:12px}
+  .backup .cond ol{margin:6px 0 0;padding-left:1.3em}
+  .backup .cond li{font-size:14px;margin-bottom:5px}
+
+  /* booking checklist */
+  .book{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line)}
+  .book li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:13px 20px;border-bottom:1px solid var(--line-soft);font-size:14px;align-items:start}
+  .book li:last-child{border-bottom:none}
+  .book .when{font-variant-numeric:tabular-nums;font-weight:600;color:var(--indigo);font-size:13px}
+  .book li.hot{background:var(--shu-wash)}
+  .book li.hot .when{color:var(--shu)}
+  @media(max-width:500px){.book li{grid-template-columns:1fr;gap:3px;padding:12px 16px}}
+
+  footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;font-size:12.5px;color:var(--caption)}
+  footer h3{font-size:13px;letter-spacing:.2em;color:var(--ink-soft);margin:0 0 10px}
+  footer ul{margin:0;padding-left:1.1em}
+  footer li{margin-bottom:6px}
+  footer .meta{margin-top:14px;font-size:11.5px;opacity:.85}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="kicker">十月導生聚 ─ 週末快閃・完整規劃</p>
+  <h1>東京・箱根 三天兩夜</h1>
+  <p class="subtitle">2026.10.15（四）夜發 ─ 10.18（日）21:43 歸抵花蓮</p>
+  <div class="chips">
+    <span class="chip key">避開 CCT 2026（10/29–31 神戶）</span>
+    <span class="chip">只請週五一天假</span>
+    <span class="chip">每人約 NT$ 3.2–4.1 萬</span>
+    <span class="chip">導聚大餐另計・導師買單</span>
+    <span class="chip">兩人／三人版通用</span>
+  </div>
+  <span class="vertical">緩解隔閡・增進交流</span>
+</header>
+
+<!-- ===== 結論 ===== -->
+<section style="margin-top:34px">
+  <p class="eyebrow">結論 ─ TL;DR</p>
+  <h2>為什麼是 10/16–18、為什麼是東京＋箱根</h2>
+  <div class="verdict">
+    <span class="vlabel">週末選擇</span>
+    <p>CCT 2026 官網證實會期為 <span class="shu">10/29（四）–10/31（六）</span>於神戶——月底那個週末絕對避開，前一週（10/23–25）科內調度也敏感。10/9–11 是台灣國慶連假疊加日本體育之日三連休，全月最貴最擠。<strong>10/16–18 台日皆為普通週末</strong>：價格人潮正常、颱風風險已降至九月的一半、東京 22/16°C 是泡湯與夜間散步體感最好的窗口。</p>
+  </div>
+  <div class="verdict">
+    <span class="vlabel">路線選擇</span>
+    <p>硬約束是「週日晚必回花蓮、週一上班」。松山–羽田市區對市區，回程 CI221 落地松山後距火車有 2.5 小時緩衝＋4 班保底——<strong>延誤 4 小時仍能當晚到家</strong>，是三條路線中容錯最大的一條，且替花蓮出發者省近 2 小時陸上交通。</p>
+  </div>
+  <p class="note" style="margin-top:12px">三案評分（滿分 60）：東京＋箱根 <span class="ind">50</span>・福岡＋由布院 49・京都＋大阪 43。福岡案僅差一分，翻盤條件見文末備案。</p>
+</section>
+
+<!-- ===== 一、四個關鍵事實 ===== -->
+<section>
+  <div class="sec-head">
+    <span class="sec-num">一</span>
+    <div><p class="eyebrow">FACTS</p><h2>決定一切的四個關鍵事實</h2></div>
+  </div>
+
+  <div class="fact">
+    <h3>1. CCT 2026 會期<span class="h3-en">官網 cct.gr.jp 證實</span></h3>
+    <p><strong>10/29（四）–10/30（五）主會期＋10/31（六）外科場</strong>，神戶國際展示場＋Portopia Hotel。</p>
+    <p><span class="shu">→ 10/30–11/1 那個週末絕對避開</span>（撞正會期）；10/23–25 是 CCT 前一週，科內若有人要飛神戶、人力調度敏感，也不理想。</p>
+  </div>
+
+  <h3>2. 十月各週末評比</h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>週末</th><th>台灣端</th><th>日本端</th><th>判定</th></tr></thead>
+      <tbody>
+        <tr><td class="num">10/2–4</td><td>需請 10/2 假</td><td>無假期</td><td><span class="pill hold">備位</span> 全月最便宜人最少，但颱風殘餘風險最高、體感偏熱</td></tr>
+        <tr class="avoid"><td class="num">10/9–11</td><td>三連假（10/9 補假）</td><td>體育之日三連休</td><td>台日雙重高峰：機票飯店雙漲、箱根被日本客擠爆。唯一優點是不用請假</td></tr>
+        <tr class="pick"><td class="num"><strong>10/16–18</strong></td><td>請 10/16 一天假</td><td>普通週末</td><td><span class="pill rec">★ 推薦</span> 價格人潮正常、氣候甜蜜點、全程夏季班表內</td></tr>
+        <tr><td class="num">10/23–25</td><td>光復節連假機票漲</td><td>普通週末</td><td><span class="pill warn">敏感</span> CCT 前一週科內調度敏感＋機票上漲</td></tr>
+        <tr class="avoid"><td class="num">10/30–11/1</td><td>—</td><td>CCT＋澀谷萬聖節</td><td><span class="pill avoid">✗ 避開</span> 撞會期＋萬聖節週六＋文化之日連休前</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="fact">
+    <h3>3. 花蓮出發的交通鐵律<span class="h3-en">台鐵 7/1 改點後實查</span></h3>
+    <ul>
+      <li><strong>週五清晨從花蓮拚不到任何上午班機</strong>：最早普悠瑪 05:50 → 台北 08:18，轉松山最快 08:45，只趕得上 10:10 後起飛的班。<span class="shu">→ 週四晚北上過夜不是選項，是必要條件</span>（18:15 #285 → 20:43 台北，18:15–19:19 有四班）。</li>
+      <li><strong>週日晚回花蓮的底線</strong>：19:25 太魯閣 #248（21:43 抵）為安全目標；其後 20:04／20:40／21:20 各一班；<strong>真正末班 22:01 #256（00:24 抵）</strong>。搭不上只能夜宿台北、週一清晨回花蓮（上班硬傷）。</li>
+      <li><strong>松山落地比桃園多約 1 小時容錯</strong>：松山入境 20–30 分＋計程車 15 分；桃園要抓入境 45–60 分＋機捷 39 分，20:00 後落地桃園當晚基本回不了花蓮。</li>
+      <li>花蓮機場 2026 年<strong>無任何日本航線</strong>（僅 Aero K 仁川線），不能指望。台鐵兩方向皆逆尖峰，開賣日準時訂即可、風險中低。</li>
+    </ul>
+  </div>
+
+  <div class="fact">
+    <h3>4. 松山–羽田航班<span class="h3-en">2026 夏季班表・適用至 10/24</span></h3>
+    <ul>
+      <li>去程首選 <strong>BR192 松山 07:20 → 羽田 11:30</strong>（備選 CI220 09:00→13:10）。</li>
+      <li>回程關鍵班 <strong class="shu">CI221 羽田 14:30 → 松山 16:55</strong>——全場最晚的安全回程：落地後距 19:25 火車有 2.5 小時緩衝、後面 4 班保底到 22:01，<strong>延誤約 4 小時仍能當晚到家</strong>。保守可改 NH853（13:20→15:50）。JL99（18:25 起飛）絕對不可訂。</li>
+      <li>票價（來回含稅／人）：經濟 <span style="font-variant-numeric:tabular-nums">TWD 15,000–20,000</span>；商務 <span style="font-variant-numeric:tabular-nums">30,000–45,000</span>（ANA 促銷曾見約 21,600 含稅）。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 二、三案比較 ===== -->
+<section>
+  <div class="sec-head">
+    <span class="sec-num">二</span>
+    <div><p class="eyebrow">SCORECARD</p><h2>三案比較 ─ 審查逐鏈驗算後評分</h2></div>
+  </div>
+  <div class="scroll">
+    <table>
+      <caption>滿分 60；「週日回程穩定度」為硬約束，權重最高</caption>
+      <thead><tr><th>向度</th><th class="c colwin">東京＋箱根</th><th class="c">福岡＋由布院</th><th class="c">京都＋大阪</th></tr></thead>
+      <tbody>
+        <tr><td>週日回程穩定度</td><td class="c colwin score-win">10</td><td class="c">9</td><td class="c">7</td></tr>
+        <tr><td>放鬆感</td><td class="c colwin">8</td><td class="c">9</td><td class="c">7</td></tr>
+        <tr><td>聊天場景品質</td><td class="c colwin">9</td><td class="c">9</td><td class="c">8</td></tr>
+        <tr><td>食物</td><td class="c colwin">9</td><td class="c">8</td><td class="c">9</td></tr>
+        <tr><td>轉乘麻煩度（少＝高分）</td><td class="c colwin">7</td><td class="c">7</td><td class="c">6</td></tr>
+        <tr><td>天氣人潮風險（低＝高分）</td><td class="c colwin">7</td><td class="c">7</td><td class="c">6</td></tr>
+        <tr><td><strong>總分</strong></td><td class="c colwin"><span class="win-num" style="font-size:16px">50</span></td><td class="c"><strong>49</strong></td><td class="c"><strong>43</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="fact" style="border-left-color:var(--indigo);list-style:none;padding-left:22px">
+    <li style="margin-bottom:8px"><strong class="ind">東京案</strong>勝在回程鏈（松山線＋CI221 的多層保險）與導聚餐廳等級／可訂性；聊天場景分層設計最完整。</li>
+    <li style="margin-bottom:8px"><strong>福岡案</strong>步調最鬆（機場離市區地鐵 5 分是結構性優勢；列車＋貸切風呂＋屋台的聊天容器密度最高），三人版結構最佳；門檻是由布院之森車票秒殺、回程 JX841 一天一班單點。</li>
+    <li><strong>關西案</strong>墊底：週日只剩早上 3 小時、CI153 起飛準點率僅 53%、關西機場跨海橋單點、兩城市搬行李稀釋放假感、無真溫泉旅館夜。留給未來「非週日晚回」的行程。</li>
+  </ul>
+</section>
+
+<!-- ===== 三、推薦方案 ===== -->
+<section>
+  <div class="sec-head">
+    <span class="sec-num">三</span>
+    <div><p class="eyebrow">THE PLAN ─ TOKYO × HAKONE</p><h2>推薦方案：東京＋箱根（10/16–18）</h2></div>
+  </div>
+
+  <h3>交通鏈總覽<span class="h3-en">每一段都有備援的回家路</span></h3>
+  <ul class="tl">
+    <li><span class="t">週四 18:15</span>台鐵 #285 自強3000 花蓮 → 台北 20:43（備選 19:06 #439）。宿台北車站周邊，不排節目——放假感從不趕路開始。</li>
+    <li><span class="t">週五 07:20</span><strong>BR192 松山 → 羽田 11:30</strong>。京急轉山手線至新宿，13:40 小田急浪漫特快（85 分並排靠窗座，¥2,420）→ 箱根湯本 → 登山電車 40 分 → 強羅 16:00 入住。</li>
+    <li><span class="t">週六 10:07</span>登山電車下山 → 小田原轉 JR → 鎌倉 12:15 散策午後 → 16:49 橫須賀線直通新橋 17:39 → 銀座 17:50 入住，19:30 導聚開席。</li>
+    <li class="hot"><span class="t">週日 14:30</span><strong>CI221 羽田 → 松山 16:55</strong>。松山入境 20–30 分＋計程車 15 分，約 17:45 抵台北車站。</li>
+    <li class="hot"><span class="t">週日 19:25</span>台鐵 #248 太魯閣 → <strong>花蓮 21:43</strong>。保底：20:04／20:40／21:20／末班 22:01（00:24 抵）。週一正常上班。</li>
+  </ul>
+  <p class="note">鐵律：週五清晨花蓮出發（最早 08:18 抵台北）趕不上任何上午班機——<strong>週四晚北上是必要條件</strong>。兩方向皆逆尖峰，開賣日準時訂票即可。</p>
+
+  <h3>逐日行程<span class="h3-en">一天只有一個主場景</span></h3>
+
+  <div class="day">
+    <div class="day-label"><span class="day-num">DAY 0・週四晚</span><h3>花蓮下班上車，台北過夜</h3></div>
+    <p>下班後台鐵 #285 花蓮 18:15 → 台北 20:43。宿台北車站周邊（凱撒／福泰桔子級 twin，每人 NT$ 1,300–1,800）。不排節目——放假感從不趕路開始。</p>
+  </div>
+
+  <div class="day soul-card">
+    <div class="day-label"><span class="day-num">DAY 1・週五</span><h3>直進箱根——溫泉旅館之夜</h3></div>
+    <p>羽田落地後新宿轉浪漫特快進山。16:00 入住強羅<strong>「季の湯 雪月花」</strong>（強羅站步行 1 分，全房附檜木露天風呂＋三間免費預約制貸切風呂）。16:30 先泡一輪 → 18:30 會席晚餐（花鳥會席或和牛涮涮鍋，兩個半小時配地酒慢慢吃）→ 浴衣夜散步 → 回房日本酒夜談或 22:00 大浴場夜湯。</p>
+    <div class="soul">本行程的靈魂夜：這是全程唯一「沒有下一個行程」的夜晚——職涯深談自然發生在這裡。</div>
+  </div>
+
+  <div class="day">
+    <div class="day-label"><span class="day-num">DAY 2・週六</span><h3>箱根晨湯 → 鎌倉順路散策 → 銀座導聚</h3></div>
+    <p>睡到自然醒、晨湯早餐——箱根的份額到上午為止。<strong>鎌倉就在箱根回東京的路上，繞路成本近乎零</strong>：10:07 登山電車下山 → 湯本轉小田原 → JR → <strong>12:15–12:30 抵鎌倉</strong>（此版週六不搭浪漫特快）。</p>
+    <p>12:30 行李寄鎌倉站西口<strong>市觀光協會有人寄物</strong>（免預約 ¥700／件）→ <strong>小町通り</strong>午餐食べ歩き → 13:50 <strong>鶴岡八幡宮</strong>＋段葛表參道 → 14:35 <strong>江之電</strong>到長谷（排隊逾 20 分就改計程車 10 分）→ 15:00 <strong>長谷寺</strong>（觀景台眺由比ヶ浜海景，最終入場 16:30）→ 15:50 <strong>高德院大佛</strong> → 16:25 回鎌倉。</p>
+    <p><span class="shu">全日軍規：16:40 回西口取行李（寄物 17:00 關門）、搭 16:49 橫須賀線</span>——直通新橋 17:39，<strong>17:50 抵銀座飯店</strong>（備援 16:59／17:16 班，每小時 4–5 班）。18:00 入住三井花園飯店銀座普米爾，19:30 導聚大餐，22:00 BAR HIGH FIVE（銀座傳奇酒吧，無酒單、跟調酒師口頭點）或有樂町高架下收尾一杯。</p>
+    <div class="rain">雨天變體：放棄江之電段，改 JR 一站到<strong>北鎌倉（圓覺寺・建長寺）</strong>——雨中古寺氣氛反而加分、全程 JR、時間軸完全不變。</div>
+  </div>
+
+  <div class="subplan">
+    <p class="sp-t">Day 2 市區備選（想省掉行李寄放與轉乘的所有變數時）</p>
+    <p class="note" style="margin-bottom:10px">中午照搭浪漫特快回新宿、行李直送銀座飯店後：</p>
+    <div class="resto" style="gap:11px">
+      <div class="r-card" style="padding:14px 18px">
+        <div class="r-head"><span class="r-name" style="font-size:15.5px">谷根千<span class="tag">備選首選</span></span></div>
+        <p style="margin-top:6px">根津神社千本鳥居 → 谷中銀座下町食べ歩き（東京著名貓町：肉のすずき現炸肉餅、貓尾巴甜甜圈、七福貓木雕）→ 16:45 登<strong>夕やけだんだん</strong>看 17:02 日落灑滿商店街 → 17:45–18:00 回銀座。商店街 18:00 打烊，13:30–17:30 剛好用好用滿。</p>
+      </div>
+      <div class="r-card" style="padding:14px 18px">
+        <div class="r-head"><span class="r-name" style="font-size:15.5px">神樂坂<span class="tag">雨天／延誤保險</span></span></div>
+        <p style="margin-top:6px">15:30 起石疊花街散策——かくれんぼ橫丁 → 兵庫橫丁（神樂坂最美石疊路地）→ 赤城神社（隈研吾監修）→ ムギマル2 老屋咖啡（開到 21:00）。日落後瓦斯燈點亮、料亭掛燈籠正是精華；有樂町線 11 分直達回銀座，就算 17:45 才走也來得及，時間彈性最大。</p>
+      </div>
+      <div class="r-card" style="padding:14px 18px;border-left:3px solid var(--gold)">
+        <div class="r-head"><span class="r-name" style="font-size:15.5px">川越（小江戶）</span><span class="pill avoid">這次放棄</span></div>
+        <p style="margin-top:6px">查證發現 <strong>10/17–18 正是川越祭</strong>（UNESCO 無形文化遺產，兩日 56–60 萬人、中心街區 10:00–22:00 封街）。但要 18:30 前回銀座就得 16:15 從人海擠上電車，注定錯過 18:00 後的曳っかわせ（山車對決）精華，且散場電車混雜是唯一可能弄砸 19:30 開席的變數——祭典與導聚結構性互斥，想看得另排一趟專門行程。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="day" style="margin-top:14px">
+    <div class="day-label"><span class="day-num">DAY 3・週日</span><h3>庭園晨走、從容回家</h3></div>
+    <p>銀座老喫茶店晨咖啡 → 09:15 <strong>濱離宮恩賜庭園</strong>（東京灣畔大名庭園 75 分鐘並肩繞園，中島の御茶屋一碗抹茶——旅程的總結對話）→ 11:00 退房 → 羽田 → 14:30 起飛 → 21:43 回到花蓮，<strong>週一正常上班</strong>。</p>
+  </div>
+
+  <h3>導聚大餐<span class="h3-en">銀座吧檯三選・週六 19:30 開席・導師買單</span></h3>
+  <div class="resto">
+    <div class="r-card">
+      <div class="r-head"><span class="r-name">銀座久兵衛 本店</span><span class="r-price">含酒 ¥25,000–33,000／人</span></div>
+      <p class="r-style">江戶前壽司吧檯 omakase・百年名店</p>
+      <p>吧檯並肩而坐、視線朝職人不對視；一貫一貫上的節奏製造數十個自然開口點。職人帶弟子的畫面，天然呼應導師與 fellow 的關係。</p>
+      <p class="note">電話或一休.com 訂位；當日取消 ¥10,000／人——行程全確認後再訂。</p>
+    </div>
+    <div class="r-card">
+      <div class="r-head"><span class="r-name">てんぷら近藤</span><span class="r-price">含酒 ¥28,000–33,000／人</span></div>
+      <p class="r-style">天婦羅吧檯・米其林二星</p>
+      <p>眼前現炸、一件一件趁燙上，上件間隔正好留出對話窗；老職人爐前五十年的手藝，是「我們做 PCI 也是這種手感活」這類話題的天然引子。</p>
+      <p class="note">官網英文線上訂位（從台灣最省事），訂 19:30 輪。</p>
+    </div>
+    <div class="r-card">
+      <div class="r-head"><span class="r-name">銀座うかい亭<span class="tag">三人版首選</span></span><span class="r-price">含酒 ¥33,000–48,000／人</span></div>
+      <p class="r-style">洋館鐵板燒・特選和牛</p>
+      <p>弧形鐵板座天然容納三人並肩，廚師現場料理是持續九十分鐘的共同注視物——女友不會被師徒話題晾在一邊，被款待感最強。</p>
+      <p class="note">TableCheck 即訂即確認。L.O. 19:30——鎌倉版 17:50 已回飯店，19:00 入座從容。</p>
+    </div>
+  </div>
+
+  <h3>住宿<span class="h3-en">商務等級・twin 分攤</span></h3>
+  <div class="hotels">
+    <div class="h-card">
+      <div class="h-name">箱根強羅 季の湯 雪月花</div>
+      <div class="h-tag">週五・溫泉旅館之夜</div>
+      <p>強羅站步行 1 分（免拖行李上坡），全房附檜木露天風呂＋三間免費貸切風呂；一泊二食慢節奏上菜。性價比最高的錨點。</p>
+      <p class="h-price">一泊二食 每人約 ¥25,000–33,000<br>≈ TWD 5,200–6,900</p>
+    </div>
+    <div class="h-card up">
+      <div class="h-name">箱根小涌園 天悠</div>
+      <div class="h-tag">想升級時的替代</div>
+      <p>全房溫泉露天風呂＋無邊際大浴場面山谷，硬體更新、景觀更開闊，會席更精緻。適合把住宿也當半個禮物的版本。</p>
+      <p class="h-price">一泊二食 每人約<br>≈ TWD 8,400–9,500</p>
+    </div>
+    <div class="h-card" style="grid-column:1/-1">
+      <div class="h-name">三井ガーデンホテル銀座プレミア</div>
+      <div class="h-tag">週六・銀座住宿</div>
+      <p>16 樓以上高樓層夜景；步行 5–10 分涵蓋導聚餐廳、BAR HIGH FIVE、有樂町高架下三個晚間場景；週日早上步行可達濱離宮，淺草線直通羽田——把週日回程鏈壓到最短的位置。超價時替代區位：日本橋／京橋（同樣直通羽田）。</p>
+      <p class="h-price">twin 每人約 TWD 3,300–5,000（10 月週六偏上緣，建議 7 月底前下訂）</p>
+    </div>
+  </div>
+
+  <h3>聊天場景設計<span class="h3-en">行程的靈魂・一天比一天深</span></h3>
+  <ol class="layers">
+    <li><b>移動暖場</b>——浪漫特快 85 分鐘並排座：不對視、窗景與便當啤酒當話引，切掉「主治 vs fellow」的工作頻道。</li>
+    <li><b>裸湯平等感</b>——脫掉白袍職級後物理上真正平等；一輪 15–20 分鐘自帶時限，沉默也不尷尬。fellow 第一次敢說真話（訓練焦慮、未來猶豫）的場景。</li>
+    <li><b>會席慢餐＋房內夜談</b>——一道一道上菜是內建節奏器；這晚沒有下一個行程，深談自然發生。</li>
+    <li><b>週六並肩散策</b>——老街食べ歩き與參道緩坡是 walk and talk 的教科書場景：並肩不對視、有東西可指、隨時停下來吃一口就重開話題；三人同行時隊形自然輪轉，誰都不會被晾著。</li>
+    <li><b>吧檯導聚</b>——兩人並肩、職人是第三點的三角對話，視線永遠有地方放；導師買單的儀式感在此兌現。</li>
+    <li><b>酒吧收尾</b>——昏暗吧檯與兩杯酒是全程防備最低點，適合「當年我當 fellow 的時候」；明早班機給對話乾淨的終點。</li>
+    <li><b>庭園總結</b>——75 分鐘繞園＋一碗抹茶的回顧型對話，把三天聊出的東西封裝帶回花蓮。</li>
+  </ol>
+  <p class="principle">原則：一天只有一個主場景，寧可留白也不塞景點——趕路是深聊的天敵。</p>
+
+  <h3>女友同行版（三人版）<span class="h3-en">白天三人同樂，關鍵時段自然切出 1:1</span></h3>
+  <div class="gf">
+    <p>v3 散策行程本身<strong>兩人三人通用</strong>（鎌倉海景、貓町、石疊花街對混合組合都友善），不必在她確認前先賭行程；她來不來只改三件事：房、餐廳人數、票數，<strong>9 月中前確定即可</strong>。</p>
+    <ul>
+      <li><b>房型鐵則：絕不三人擠一室</b>——箱根與銀座都改兩室（情侶雙人房＋導師單人利用房，加價約 ¥5,000–8,000）。</li>
+      <li><b>泡湯反而更順</b>：導師與 fellow 照樣在男湯完成 1:1 深聊，女友泡女湯、晚點情侶再包貸切風呂，各得其所。</li>
+      <li><b>週六鎌倉</b>：三人隊形自然輪轉；長谷寺海景觀景台與江之電是女友會喜歡的段落。</li>
+      <li><b>導聚改うかい亭首選</b>——弧形座三人並肩、廚師表演讓女友不被心臟科話題晾著（護理背景與醫療話題本有交集，導師記得輪流拋話題給她）；含女友一起請，這是導聚禮數。</li>
+      <li><b>週六酒吧一杯後導師先回飯店</b>，把銀座夜留給情侶——識相的退場本身就是導師送的禮物；1:1 深聊份額已在週五男湯與夜談完成。</li>
+      <li><b>費用</b>：機票火車一次訂三張、浪漫特快劃 2+1；成本結構與兩人版幾乎相同，僅導師單人房加價一項。導聚三人份約 ¥99,000–144,000 ≈ TWD 21,000–30,000。</li>
+    </ul>
+  </div>
+
+  <h3>預算<span class="h3-en">兩人版・每人・¥1 ≈ TWD 0.21</span></h3>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>項目</th><th class="num">每人估計（TWD）</th></tr></thead>
+      <tbody>
+        <tr><td>松山–羽田經濟艙來回（商務 +15,000–25,000）</td><td class="num">15,000–20,000</td></tr>
+        <tr><td>台鐵花蓮–台北來回</td><td class="num">1,166</td></tr>
+        <tr><td>週四台北過夜（twin 分攤）</td><td class="num">1,300–1,800</td></tr>
+        <tr><td>箱根雪月花一泊二食（週五平日價帶）</td><td class="num">5,200–6,900</td></tr>
+        <tr><td>銀座三井花園（twin 分攤）</td><td class="num">3,300–5,000</td></tr>
+        <tr><td>日本境內交通（浪漫特快單程＋登山電車＋JR 鎌倉段＋江之電＋寄物＋市區，約 ¥9,500；不買箱根周遊券）</td><td class="num">~2,000</td></tr>
+        <tr><td>其餘餐飲酒水</td><td class="num">2,500–3,800</td></tr>
+        <tr class="pick"><td><strong>合計（中位 36,000）</strong></td><td class="num"><strong>約 32,000–41,000</strong></td></tr>
+        <tr><td>導聚大餐（導師買單・另計）</td><td class="num">兩人 10,500–20,000<br>三人 15,800–30,000</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>風險與 Plan B</h3>
+  <div class="risk"><b>颱風</b>（唯一能整鏈打斷的因子；十月中旬機率已是九月一半，2019 哈吉貝 10/12 登陸為例）：出發前 5 天盯氣象廳／JTWC。Plan B＝改隔日早班機＋週一 05:50 #203 回花蓮（08:18 抵）——<strong>事先向科內報備「最壞週一上午遲到」，機票買可改簽艙等</strong>（不買廉航紅眼的原因）。</div>
+  <div class="risk"><b>CI221 滿位</b>：7 月底前開票；退而求 NH853（13:20→15:50，犧牲濱離宮晨走）。</div>
+  <div class="risk"><b>鎌倉兩條軍規</b>：16:40 回鎌倉站西口取行李（寄物 17:00 關門）、搭 16:49（至遲 16:59）橫須賀線。江之電週六排隊逾 20 分就改計程車，別硬等。散策免預約，臨場改谷根千／神樂坂／北鎌倉零成本。</div>
+  <div class="risk"><b>羽田入境＋導聚訂位</b>：T3 週五午後入境可能 45–90 分，主計畫堅持 BR192（11:30 落地）、浪漫特快每 30 分一班鏈不斷。餐廳取消政策嚴——機票火車旅館全確認後再訂餐廳，先用 TableCheck 可退的うかい亭保底。</div>
+</section>
+
+<!-- ===== 四、備案 ===== -->
+<section>
+  <div class="sec-head">
+    <span class="sec-num">四</span>
+    <div><p class="eyebrow">BACKUP ─ FUKUOKA × YUFUIN</p><h2>備案：福岡＋由布院（差 1 分的第二名）</h2></div>
+  </div>
+  <div class="backup">
+    <p><strong>骨架</strong>：週五 BR106 桃園 08:00→福岡 11:20（週四晚宿桃園機場諾富特）→ 14:38 <strong>由布院之森</strong>觀光列車（來回 4.5 小時的移動聊天室）→ 宿<strong>山のホテル夢想園</strong>一泊二食（男湯百疊大露天「御夢想の湯」正對由布岳＋4 間貸切風呂，20:45 貸切風呂是夜聊核心）→ 週六金鱗湖晨霧散步 → 12:01 列車回博多 → 宿<strong>都ホテル博多</strong>（博多站直結＋屋上天然溫泉）→ 導聚 <strong>鮨さかい</strong>（米其林星級 ¥30,800 omakase）或 <strong>さざんか鐵板燒</strong>（三人版首選）→ 21:30 <strong>中洲屋台</strong>燒酎收尾（頂級壽司後接 ¥700 燒酎的反差就是放假感）→ 週日 <strong>JX841 14:15→桃園 15:45</strong> → 19:25 台鐵 → 21:43 花蓮。</p>
+    <p style="margin-bottom:0"><strong>預算</strong>：每人約 TWD 30,000–38,000；壓縮版（虎航＋彩岳館＋BLOSSOM）可到 25,000–28,000。導聚：鮨さかい兩人約 TWD 15,000–17,000；さざんか兩人約 8,000–13,000。</p>
+    <div class="cond">
+      <strong style="font-size:14px">改選此案的條件（任一成立）：</strong>
+      <ol>
+        <li>女友確定同行（和室加鋪／兩室、列車 4 人 BOX 席、鐵板燒弧形吧檯——三人結構天然比東京案順）</li>
+        <li>預算想壓到每人 3 萬上下</li>
+        <li>兩人明確偏好「溫泉放空」大於「名店美食」</li>
+        <li>BR192／CI221 或雪月花訂不到</li>
+      </ol>
+      <p class="note" style="margin:10px 0 0"><strong>兩個門檻</strong>：由布院之森車票乘車前 1 個月 10:00 JST 開賣秒殺（9/16、9/17 台灣時間上午 9 點準時搶，沒搶到降級特急ゆふ或巴士、行程不破）；JX841 一天一班單點（備援 AK1511 16:20→17:50 偏緊，最壞週一早班回＋請半天假）。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 五、訂票時程 ===== -->
+<section>
+  <div class="sec-head">
+    <span class="sec-num">五</span>
+    <div><p class="eyebrow">TIMELINE ─ 從現在到出發</p><h2>訂票時程表</h2></div>
+  </div>
+  <ul class="book">
+    <li><span class="when">現在（7 月上旬）</span><span>跟 fellow 定案週末 10/16–18、兩人請 10/16 假；下訂<strong>雪月花＋三井花園</strong>（選可免費取消方案）</span></li>
+    <li><span class="when">7 月中</span><span>開始留意導聚餐廳放位（近藤官網英文訂位；うかい亭 TableCheck 可先鎖、前日取消 50%）</span></li>
+    <li class="hot"><span class="when">7 月底前</span><span><strong>開機票：BR192 去＋CI221 回</strong>（CI221 熱門；商務艙可等 ANA 促銷）。三人版一次訂三張</span></li>
+    <li><span class="when">8 月底</span><span>查東京巨蛋／場館當週末演唱會檔期，確認房價無異常</span></li>
+    <li><span class="when">9/16 前後</span><span>小田急浪漫特快開賣（乘車前 1 個月，EMot／官網刷台灣卡）：<strong>只需訂週五去程</strong>並排座（鎌倉版週六不搭；走谷根千／神樂坂備案才加訂回程；三人劃 2+1）</span></li>
+    <li><span class="when">9 月中前</span><span>女友是否同行最後確認——旅館改兩室、うかい亭改三位、機票火車加一張（鎌倉散策免預約，兩人三人通用）</span></li>
+    <li class="hot"><span class="when">9/17 00:00</span><span><strong>台鐵開賣 10/15</strong>（28 天前）：搶 #285 花蓮 18:15</span></li>
+    <li class="hot"><span class="when">9/20 00:00</span><span><strong>台鐵開賣 10/18</strong>：搶 #248 台北 19:25（逆尖峰、風險低；花東實名制備援）</span></li>
+    <li><span class="when">全部確認後</span><span>最後才訂導聚餐廳（嚴取消政策的久兵衛／近藤此時再下）</span></li>
+    <li><span class="when">出發前 5 天起</span><span>盯颱風路徑；出發當天查交通運行情報</span></li>
+  </ul>
+</section>
+
+<footer>
+  <h3>附註・查證來源</h3>
+  <ul>
+    <li>台鐵 10 月時刻以 2026/7/1 改點後班表推定（10 月檔尚未公布），開賣時按實際日期再確認。</li>
+    <li>航班為 2026 夏季班表（10/24 止），10/16–18 全程適用；若改期到 10/25 之後務必以冬季班表重查。</li>
+    <li>會期、假期、班次、餐廳旅館價格均經網路查證：CCT 官網（cct.gr.jp）、行政院人事行政總處 115 年行事曆、台鐵開放資料、Trip.com 航班實績、鎌倉市觀光協會、各旅館餐廳官網／訂位平台。</li>
+  </ul>
+  <p class="meta">2026-07-03 研究定稿・v3（週六改鎌倉順路散策，兩人／三人版通用）。完整文字版含關西案分析：Desktop／十月導生聚／導生聚日本行程規劃.md</p>
+</footer>
+</div>
+</body>
+</html>
